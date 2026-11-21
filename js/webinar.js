@@ -2,7 +2,7 @@
 // payyourselffirst.com/api/webinar (the pyf-webinar Cloudflare Worker).
 (function () {
     // Site key of the Turnstile widget for payyourselffirst.com (public, not a secret).
-    var TURNSTILE_SITE_KEY = 'PASTE_TURNSTILE_SITE_KEY_HERE';
+    var TURNSTILE_SITE_KEY = '0x4AAAAAAGL_VTYy2ErB6Gcz';
     var API = '/api/webinar';
     var AID_KEY = 'pyf_webinar_aid';
     var AID_RE = /^[A-Za-z0-9_-]{1,40}$/;
