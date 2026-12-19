@@ -531,7 +531,7 @@
             <div class="container mx-auto px-4 py-16 md:py-24">
                 
                 <div class="text-center max-w-5xl mx-auto mb-16">
-                    <h2 class="text-2xl font-bold text-brand-dark leading-relaxed" x-text="pageData.contact_us.bottom_text || 'We're committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don't hesitate to reach out.'"></h2>
+                    <h2 class="text-2xl font-bold text-brand-dark leading-relaxed" x-text="pageData.contact_us.bottom_text || 'We’re committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don’t hesitate to reach out.'"></h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -703,7 +703,7 @@
                             cta_text: 'Go To Form',
                             cta_link: '#form'
                         },
-                        bottom_text: 'We're committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don't hesitate to reach out.',
+                        bottom_text: 'We’re committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don’t hesitate to reach out.',
                         bottom_notices: [
                             {icon: 'fa-user-clock', text: 'Please Allow 1-2 Business Days For A Response'},
                             {icon: 'fa-stop', text: 'PYF Cannot and Does Not Provide Tax, Legal, or Medical Advice'},
@@ -1028,7 +1028,7 @@
                         { id: 'support-hub', type: 'support_hub', label: 'Support Hub', support_heading: supportSection.heading, helpful_links_heading: serviceLinks.heading, link_prefix: serviceLinks.link_prefix, phone: info.phone, cards: supportCards, helpful_links: helpfulLinks, portal_buttons: portalButtons },
                         { id: 'service-provider', type: 'service_provider', label: 'Service Provider Help', headline: serviceProvider.headline, desc1: serviceProvider.desc1, desc2: serviceProvider.desc2, list: Array.isArray(serviceProvider.list) && serviceProvider.list.length ? serviceProvider.list : [...defaultServiceProviderList], desc3: serviceProvider.desc3, image: serviceProvider.image, cta_text: serviceProvider.cta_text, cta_link: serviceProvider.cta_link },
                         { id: 'mailing-address', type: 'mailing_address', label: 'Mailing Address', heading: mapImage.heading, image: mapImage.image, address: info.address },
-                        { id: 'bottom-notices', type: 'bottom_notices', label: 'Bottom Notices', bottom_text: source.bottom_text || "We're committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don't hesitate to reach out.", notices: notices.map((notice, index) => ({ id: notice?.id || `contact-notice-${index + 1}`, icon: notice?.icon || 'fa-check', text: notice?.text || '' })) }
+                        { id: 'bottom-notices', type: 'bottom_notices', label: 'Bottom Notices', bottom_text: source.bottom_text || "We’re committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don’t hesitate to reach out.", notices: notices.map((notice, index) => ({ id: notice?.id || `contact-notice-${index + 1}`, icon: notice?.icon || 'fa-check', text: notice?.text || '' })) }
                     ];
                 },
                 normalizeContactUsSections(sections, source = {}) {
@@ -1119,7 +1119,7 @@
                         },
                         service_provider: { ...(merged.service_provider || {}), ...(serviceProviderSection || {}) },
                         map_image: { heading: mailingSection.heading || sectionDefaults[4].heading, image: mailingSection.image || sectionDefaults[4].image },
-                        bottom_text: bottomSection.bottom_text || "We're committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don't hesitate to reach out.",
+                        bottom_text: bottomSection.bottom_text || "We’re committed to making your experience with Pay Yourself First as smooth and supportive as possible. If you need help, don’t hesitate to reach out.",
                         bottom_notices: Array.isArray(bottomSection.notices) ? bottomSection.notices : [],
                         sections
                     };
